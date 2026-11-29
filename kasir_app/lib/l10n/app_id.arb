@@ -1,0 +1,67 @@
+{
+  "@@locale": "id",
+  "appTitle": "Kasirku",
+  "@appTitle": {
+    "description": "Judul aplikasi"
+  },
+  "navPos": "Kasir",
+  "@navPos": {
+    "description": "Label tab navigasi Kasir"
+  },
+  "navProducts": "Produk",
+  "@navProducts": {
+    "description": "Label tab navigasi Produk"
+  },
+  "navTransactions": "Transaksi",
+  "@navTransactions": {
+    "description": "Label tab navigasi Transaksi"
+  },
+  "navReports": "Laporan",
+  "@navReports": {
+    "description": "Label tab navigasi Laporan"
+  },
+  "navMore": "Lainnya",
+  "@navMore": {
+    "description": "Label tab navigasi Lainnya"
+  },
+  "btnPay": "Bayar",
+  "@btnPay": {
+    "description": "Teks tombol bayar"
+  },
+  "btnSave": "Simpan",
+  "@btnSave": {
+    "description": "Teks tombol simpan"
+  },
+  "btnCancel": "Batal",
+  "@btnCancel": {
+    "description": "Teks tombol batal"
+  },
+  "searchProduct": "Cari produk...",
+  "@searchProduct": {
+    "description": "Placeholder pencarian produk"
+  },
+  "total": "Total",
+  "@total": {
+    "description": "Label total belanja"
+  },
+  "change": "Kembalian",
+  "@change": {
+    "description": "Label uang kembalian"
+  },
+  "cash": "Tunai",
+  "@cash": {
+    "description": "Metode pembayaran tunai"
+  },
+  "qris": "QRIS",
+  "@qris": {
+    "description": "Metode pembayaran QRIS"
+  },
+  "transfer": "Transfer",
+  "@transfer": {
+    "description": "Metode pembayaran transfer bank"
+  },
+  "kasbon": "Kasbon",
+  "@kasbon": {
+    "description": "Metode pembayaran kasbon atau utang"
+  }
+}

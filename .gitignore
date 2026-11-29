@@ -1,0 +1,24 @@
+# Flutter SDK
+/flutter/
+
+# Build artifacts & APKs
+*.apk
+*.aab
+
+# Local dumps, notes & backups
+kasirgo_features_dump.txt
+laporan_reverse_engineering_kasirgo.md
+*.bak
+
+# Local environment & secrets
+.env
+.env.*
+**/local.properties
+*.jks
+*.keystore
+key.properties
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
